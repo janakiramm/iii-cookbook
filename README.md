@@ -22,8 +22,8 @@ Scenarios group by domain (agents, iot, edge, backend-api, data-pipelines, realt
 Install the engine:
 
 ```bash
-curl -fsSL https://install.iii.dev | sh
-iii start
+curl -fsSL https://install.iii.dev/iii/main/install.sh | sh
+iii
 ```
 
 Or run it in Docker:
